@@ -8,6 +8,7 @@ class Product
         protected string $name,
         protected float $price,
         private string $sku
+    
     ) {}
 
     final public function getSku(): string
