@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 class StudentRecord
 {
-    /** @var array<string, float> */
+    
     private array $scores = [];
 
     public function __construct(
